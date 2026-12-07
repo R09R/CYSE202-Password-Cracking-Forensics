@@ -76,7 +76,5 @@ In real-world forensic investigations, examiners can leverage massive public pas
 
 ## 4. Repository Contents
 * `CYSE202_Password_Cracking_Illustrated.pptx` — Full presentation slides (PowerPoint format)
-* `CYSE202_Password_Cracking_Illustrated.pdf` — Presentation slides (PDF format)
 * `Employee_Salaries_Q3.csv` — Synthetic payroll dataset used in the case simulation
 * `wordlist.txt` — Targeted password dictionary used during the live demo
-* `screenshots/` — Step-by-step terminal captures documenting hash extraction, cracking, and `SHA-256` verification
